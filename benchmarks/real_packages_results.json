@@ -1,0 +1,176 @@
+{
+  "versions": {
+    "textstat": "0.7.13",
+    "lexicalrichness": "0.5.1",
+    "lexical-diversity": "0.1.1",
+    "taaled": "0.32",
+    "corpus-toolkit": "0.32"
+  },
+  "corpora": {
+    "pydoc_tech": {
+      "n_docs": 500,
+      "tokens_min": 185,
+      "tokens_median": 299,
+      "tokens_max": 357,
+      "maas": {
+        "n": 500,
+        "mean_taaled": 0.058338,
+        "mean_lr": 0.025336,
+        "mean_quanteda_formula": 0.240971,
+        "ratio_min": 2.302585093,
+        "ratio_max": 2.302585093,
+        "quanteda_over_lr_mean": 9.51
+      },
+      "mtld": {
+        "n": 500,
+        "mean_taaled": 45.024,
+        "mean_lr": 42.616,
+        "mean_abs_diff": 3.04,
+        "mean_rel_pct": 9.23,
+        "max_abs_diff": 16.202,
+        "spearman_rho": 0.9596,
+        "taaled_zeros_on_25w_excerpts": 9
+      },
+      "msttr_exact100": {
+        "n": 500,
+        "mean_abs_diff": 0.0441,
+        "max_abs_diff": 0.23,
+        "spearman_rho": 0.7595
+      },
+      "yule_ki": {
+        "n": 500,
+        "mean_ki": 1777.54,
+        "pct_of_10000": 17.78
+      },
+      "textstat": {
+        "n": 500,
+        "dc_v2_lt_v1_pct": 100.0,
+        "dc_mean_drop_grades": 1.645,
+        "dc_max_drop_grades": 6.357,
+        "dc_cliff_crossings": 21,
+        "gf_ts_lt_spec_pct": 87.8,
+        "gf_mean_drop_grades": 0.328,
+        "gf_max_drop_grades": 2.394
+      },
+      "corpus_toolkit": {
+        "target_word": "object",
+        "n_collocates": 359,
+        "mi_bias_min": 3.0,
+        "mi_bias_max": 3.0,
+        "soa_valid_range5": 5095,
+        "soa_dropped_pct": 90.1,
+        "soa_top50_anti_collocations": 23
+      }
+    },
+    "ted2020_talks": {
+      "n_docs": 500,
+      "tokens_min": 38,
+      "tokens_median": 192,
+      "tokens_max": 396,
+      "maas": {
+        "n": 500,
+        "mean_taaled": 0.043727,
+        "mean_lr": 0.018991,
+        "mean_quanteda_formula": 0.207742,
+        "ratio_min": 2.302585093,
+        "ratio_max": 2.302585093,
+        "quanteda_over_lr_mean": 10.94
+      },
+      "mtld": {
+        "n": 500,
+        "mean_taaled": 76.004,
+        "mean_lr": 75.567,
+        "mean_abs_diff": 3.556,
+        "mean_rel_pct": 5.59,
+        "max_abs_diff": 44.489,
+        "spearman_rho": 0.9799,
+        "taaled_zeros_on_25w_excerpts": 14
+      },
+      "msttr_exact100": {
+        "n": 481,
+        "mean_abs_diff": 0.0362,
+        "max_abs_diff": 0.26,
+        "spearman_rho": 0.738
+      },
+      "yule_ki": {
+        "n": 500,
+        "mean_ki": 3045.87,
+        "pct_of_10000": 30.46
+      },
+      "textstat": {
+        "n": 500,
+        "dc_v2_lt_v1_pct": 99.8,
+        "dc_mean_drop_grades": 0.869,
+        "dc_max_drop_grades": 3.464,
+        "dc_cliff_crossings": 0,
+        "gf_ts_lt_spec_pct": 86.8,
+        "gf_mean_drop_grades": 0.577,
+        "gf_max_drop_grades": 2.222
+      },
+      "corpus_toolkit": {
+        "target_word": "that",
+        "n_collocates": 446,
+        "mi_bias_min": 3.0,
+        "mi_bias_max": 3.0,
+        "soa_valid_range5": 2127,
+        "soa_dropped_pct": 78.1,
+        "soa_top50_anti_collocations": 18
+      }
+    },
+    "ami_meetings": {
+      "n_docs": 500,
+      "tokens_min": 164,
+      "tokens_median": 212,
+      "tokens_max": 232,
+      "maas": {
+        "n": 500,
+        "mean_taaled": 0.056128,
+        "mean_lr": 0.024376,
+        "mean_quanteda_formula": 0.2365,
+        "ratio_min": 2.302585093,
+        "ratio_max": 2.302585093,
+        "quanteda_over_lr_mean": 9.7
+      },
+      "mtld": {
+        "n": 500,
+        "mean_taaled": 49.398,
+        "mean_lr": 45.559,
+        "mean_abs_diff": 4.434,
+        "mean_rel_pct": 11.31,
+        "max_abs_diff": 37.378,
+        "spearman_rho": 0.9538,
+        "taaled_zeros_on_25w_excerpts": 4
+      },
+      "msttr_exact100": {
+        "n": 500,
+        "mean_abs_diff": 0.0377,
+        "max_abs_diff": 0.15,
+        "spearman_rho": 0.7479
+      },
+      "yule_ki": {
+        "n": 500,
+        "mean_ki": 2136.67,
+        "pct_of_10000": 21.37
+      },
+      "textstat": {
+        "n": 500,
+        "dc_v2_lt_v1_pct": 100.0,
+        "dc_mean_drop_grades": 1.819,
+        "dc_max_drop_grades": 5.29,
+        "dc_cliff_crossings": 17,
+        "gf_ts_lt_spec_pct": 87.4,
+        "gf_mean_drop_grades": 0.501,
+        "gf_max_drop_grades": 2.2
+      },
+      "corpus_toolkit": {
+        "target_word": "yeah",
+        "n_collocates": 455,
+        "mi_bias_min": 3.0,
+        "mi_bias_max": 3.0,
+        "soa_valid_range5": 3094,
+        "soa_dropped_pct": 81.6,
+        "soa_top50_anti_collocations": 31
+      }
+    }
+  }
+}

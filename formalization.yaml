@@ -1,0 +1,677 @@
+library: LingMath
+lean_toolchain: leanprover/lean4:v4.36.0
+mathlib_rev: v4.36.0
+total_lingmath_theorems: 127
+verified_axiom_clean_count: 127
+allowed_axioms: [propext, Classical.choice, Quot.sound]
+modules:
+  - module: LingMath.Diversity
+    file: LingMath/Diversity.lean
+    title: "Pillar 1 \u2014 Lexical Diversity, Frequency Moments & Information-Theoretic Richness"
+    count: 32
+    theorems:
+      - name: LingMath.Diversity.types_le_tokens
+        kind: theorem
+        line: 31
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "In type\u2013token analysis, every distinct type accounts for at least one token."
+      - name: LingMath.Diversity.ttr_pos
+        kind: theorem
+        line: 35
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "The type\u2013token ratio of a nonempty text is strictly positive."
+      - name: LingMath.Diversity.ttr_le_one
+        kind: theorem
+        line: 40
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "The type\u2013token ratio is at most one for every text."
+      - name: LingMath.Diversity.ttr_eq_one_iff_nodup
+        kind: theorem
+        line: 44
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "A nonempty text attains unit type\u2013token ratio exactly when no token repeats."
+      - name: LingMath.Diversity.types_mono_append
+        kind: theorem
+        line: 51
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Vocabulary growth under concatenation is bounded by the vocabulary of the added text."
+      - name: LingMath.Diversity.herdanC_bounds
+        kind: theorem
+        line: 70
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Herdan's C lies in the unit interval for a vocabulary between one and the text length."
+      - name: LingMath.Diversity.herdanC_eq_one_iff
+        kind: theorem
+        line: 76
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Herdan's C attains one precisely when the vocabulary exhausts the tokens."
+      - name: LingMath.Diversity.herdanC_strictMono_V
+        kind: theorem
+        line: 82
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "At fixed length greater than one, Herdan's C strictly increases with positive type count."
+      - name: LingMath.Diversity.guiraudR_le_sqrt
+        kind: theorem
+        line: 87
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Guiraud's R ranges from zero to the square root of the token count."
+      - name: LingMath.Diversity.guiraudR_sq_eq
+        kind: theorem
+        line: 93
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Squaring Guiraud's R gives the ordinary type\u2013token ratio times the type count."
+      - name: LingMath.Diversity.log_le_dugastU
+        kind: theorem
+        line: 99
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Dugast's Uber index is at least log length when at least one type repeats."
+      - name: LingMath.Diversity.dugastU_eq_inv_maas
+        kind: theorem
+        line: 106
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "In the natural-log convention, Dugast's U is the reciprocal of Maas's index."
+      - name: LingMath.Diversity.tokenTotal_le_moment2
+        kind: theorem
+        line: 132
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "In Yule's frequency table each observed count contributes at least itself to moment two."
+      - name: LingMath.Diversity.moment2_le_tokenTotal_sq
+        kind: theorem
+        line: 138
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Simpson's same-type ordered pairs are bounded by the number of all ordered token pairs."
+      - name: LingMath.Diversity.sq_tokenTotal_le_card_mul_moment2
+        kind: theorem
+        line: 142
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Cauchy\u2013Schwarz bounds squared token mass by vocabulary size times Yule's second moment."
+      - name: LingMath.Diversity.yuleK_nonneg
+        kind: theorem
+        line: 147
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Yule's K (1944) is nonnegative for every frequency table."
+      - name: LingMath.Diversity.yuleK_eq_zero_iff_all_hapax
+        kind: theorem
+        line: 152
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Yule's K (1944) vanishes on an observed vocabulary exactly when every type is a hapax."
+      - name: LingMath.Diversity.yuleK_lt_const
+        kind: theorem
+        line: 169
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Yule's K (1944) has the finite-length ceiling attained by a one-type vocabulary."
+      - name: LingMath.Diversity.yuleK_mul_yuleI
+        kind: theorem
+        line: 179
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Yule's K and I (1944) multiply to ten thousand when repeated tokens give positive excess."
+      - name: LingMath.Diversity.simpsonD_ge_inv_types
+        kind: theorem
+        line: 185
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Simpson's concentration is at least reciprocal vocabulary size for positive token mass."
+      - name: LingMath.Diversity.simpsonD_le_one
+        kind: theorem
+        line: 195
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Simpson's with-replacement concentration is at most one."
+      - name: LingMath.Diversity.yuleK_eq_scaled_simpsonD_sub_inv
+        kind: theorem
+        line: 199
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Yule's K (1944) is scaled Simpson concentration with the self-pair contribution removed."
+      - name: LingMath.Diversity.shannonH_nonneg
+        kind: theorem
+        line: 220
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Shannon entropy (1948) is nonnegative for a positive type distribution of unit mass."
+      - name: LingMath.Diversity.shannonH_le_log_card
+        kind: theorem
+        line: 228
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "The Gibbs bound caps Shannon entropy (1948) by log vocabulary size."
+      - name: LingMath.Diversity.shannonH_uniform
+        kind: theorem
+        line: 239
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "A uniform vocabulary attains Shannon's maximum entropy of log type count."
+      - name: LingMath.Diversity.perplexity_and_evenness_bounds
+        kind: theorem
+        line: 251
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Shannon perplexity lies between one and vocabulary size, and Pielou evenness in [0,1]. At a singleton the totalized quotient defining evenness takes the value zero."
+      - name: LingMath.Diversity.inv_simpson_le_perplexity
+        kind: theorem
+        line: 263
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Hill's order-two effective vocabulary (inverse Simpson) is at most Shannon perplexity."
+      - name: LingMath.Diversity.maas_nonneg
+        kind: theorem
+        line: 279
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Maas's index is nonnegative whenever a positive vocabulary fits in its text."
+      - name: LingMath.Diversity.maas_le_inv_logb
+        kind: theorem
+        line: 284
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "At fixed length, the single-type vocabulary supplies the upper bound for Maas's index."
+      - name: LingMath.Diversity.maas_base_change
+        kind: theorem
+        line: 291
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Changing Maas's base multiplies every index by the same logarithmic conversion factor."
+      - name: LingMath.Diversity.maas_rank_invariance
+        kind: theorem
+        line: 298
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Maas rankings agree across log bases and are preserved by the square-root convention when the first score is nonnegative."
+      - name: LingMath.Diversity.maas_length_shrink_under_const_ttr
+        kind: theorem
+        line: 310
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "At a fixed type\u2013token ratio strictly between zero and one, Maas's index strictly decreases as text length increases above one."
+  - module: LingMath.Dispersion
+    file: LingMath/Dispersion.lean
+    title: "Pillar 2a \u2014 Corpus Dispersion Bounds, Contraction & Rank Compatibility"
+    count: 17
+    theorems:
+      - name: LingMath.Dispersion.DP_nonneg
+        kind: theorem
+        line: 27
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Gries (2008): deviation of proportions is nonnegative on every finite partition."
+      - name: LingMath.Dispersion.DP_eq_zero_iff
+        kind: theorem
+        line: 32
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Gries (2008): DP vanishes exactly when every part receives its expected word share."
+      - name: LingMath.Dispersion.DP_eq_sum_pos_diff
+        kind: theorem
+        line: 37
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Gries (2008): with equal total mass, DP equals the sum of positive excess shares."
+      - name: LingMath.Dispersion.DP_le_one_sub_min
+        kind: theorem
+        line: 49
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Gries (2020): a lower bound on part sizes gives the partition-specific DP ceiling."
+      - name: LingMath.Dispersion.DP_le_one
+        kind: theorem
+        line: 62
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Gries (2008): the deviation between probability shares is at most one."
+      - name: LingMath.Dispersion.DP_attains_ceiling
+        kind: theorem
+        line: 68
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Gries (2020): concentration in a part of share m gives DP exactly 1 \u2212 m. Choosing a smallest part thus attains the partition ceiling."
+      - name: LingMath.Dispersion.DP_symm
+        kind: theorem
+        line: 79
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Gries (2008): exchanging expected and observed shares preserves DP."
+      - name: LingMath.Dispersion.DP_triangle
+        kind: theorem
+        line: 83
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Gries (2008): DP between two profiles is bounded by their distances through a third."
+      - name: LingMath.Dispersion.DP_sum_equiv
+        kind: theorem
+        line: 91
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Gries (2008): bijectively relabeling corpus parts and both profiles preserves DP."
+      - name: LingMath.Dispersion.DP_merge_le
+        kind: theorem
+        line: 96
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Gries (2008): pooling distinct parts a and b under label a can only decrease DP."
+      - name: LingMath.Dispersion.DP_norm_bounds
+        kind: theorem
+        line: 116
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Gries (2020): dividing DP by the partition ceiling gives a score in the unit interval."
+      - name: LingMath.Dispersion.DP_norm_attains_ceiling
+        kind: theorem
+        line: 123
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Gries (2020): concentration in a smallest part gives normalized DP exactly one."
+      - name: LingMath.Dispersion.DP_norm_rank_reversal
+        kind: theorem
+        line: 130
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Gries (2020): a balanced two-part corpus and a 10:90 corpus give opposite rankings under raw and ceiling-normalized DP."
+      - name: LingMath.Dispersion.juillandD_nonneg_of_nonneg
+        kind: theorem
+        line: 148
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Juilland's D is nonnegative for nonnegative frequencies with positive mean."
+      - name: LingMath.Dispersion.juillandD_le_one
+        kind: theorem
+        line: 167
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Juilland's D is at most one because its normalized dispersion term is nonnegative."
+      - name: LingMath.Dispersion.juillandD_eq_one_iff_const
+        kind: theorem
+        line: 171
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Juilland's D attains one exactly when every part frequency equals the positive mean."
+      - name: LingMath.Dispersion.carrollD2_bounds
+        kind: theorem
+        line: 185
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Carroll's D\u2082 (Shannon 1948) lies between zero and one, including for empty word shares."
+  - module: LingMath.Keyness
+    file: LingMath/Keyness.lean
+    title: "Pillar 2b \u2014 Keyness, Collocation Scaling & Association Bounds"
+    count: 17
+    theorems:
+      - name: LingMath.Keyness.pmi_symm
+        kind: theorem
+        line: 30
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Church and Hanks (1990): exchanging the two words preserves PMI."
+      - name: LingMath.Keyness.pmi_indep_eq_zero
+        kind: theorem
+        line: 34
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Church and Hanks (1990): independent words have zero PMI."
+      - name: LingMath.Keyness.pmi_upper_bounds
+        kind: theorem
+        line: 39
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "The smaller marginal surprisal and the joint surprisal both bound the PMI of Church and Hanks (1990), as used in Bouma's normalization (2009)."
+      - name: LingMath.Keyness.npmi_le_one
+        kind: theorem
+        line: 49
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Bouma (2009): joint self-information normalizes PMI to at most one."
+      - name: LingMath.Keyness.npmi_ge_neg_one
+        kind: theorem
+        line: 55
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Bouma (2009): a marginal product at most one gives the lower endpoint bound for NPMI."
+      - name: LingMath.Keyness.pmi_base_change
+        kind: theorem
+        line: 62
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Church and Hanks (1990): changing PMI units multiplies by the old base's log in new units."
+      - name: LingMath.Keyness.pmi_window_span_shift
+        kind: theorem
+        line: 67
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Church and Hanks (1990): counting S opportunities per token subtracts log S from PMI."
+      - name: LingMath.Keyness.dice_bounds
+        kind: theorem
+        line: 82
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Dice association lies in the unit interval for admissible co-occurrence counts."
+      - name: LingMath.Keyness.dice_symm
+        kind: theorem
+        line: 87
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Dice association treats both members of a collocation symmetrically."
+      - name: LingMath.Keyness.logDice_le_fourteen
+        kind: theorem
+        line: 91
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Rychl\u00fd (2008): fourteen bounds logDice for admissible counts."
+      - name: LingMath.Keyness.logDice_mono_fxy
+        kind: theorem
+        line: 98
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Rychl\u00fd (2008): increasing a positive joint count at fixed marginals increases logDice weakly."
+      - name: LingMath.Keyness.logDice_scale_invariant
+        kind: theorem
+        line: 108
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Rychl\u00fd (2008): common positive rescaling of all frequencies preserves logDice."
+      - name: LingMath.Keyness.g2_nonneg
+        kind: theorem
+        line: 123
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Dunning (1993): positive observed and expected counts of equal total give nonnegative G\u00b2."
+      - name: LingMath.Keyness.g2_eq_zero_of_eq
+        kind: theorem
+        line: 138
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Dunning (1993): cellwise agreement of observed and expected counts gives zero deviance."
+      - name: LingMath.Keyness.g2_linear_scaling
+        kind: theorem
+        line: 143
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Dunning (1993): positive corpus replication scales G\u00b2 by the replication factor."
+      - name: LingMath.Keyness.logRatio_scale_invariant
+        kind: theorem
+        line: 152
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Hardie (2014): independently replicating either corpus preserves Log Ratio."
+      - name: LingMath.Keyness.logRatio_antisymm
+        kind: theorem
+        line: 157
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Hardie (2014): exchanging target and reference negates Log Ratio."
+  - module: LingMath.Agreement
+    file: LingMath/Agreement.lean
+    title: "Pillar 3a \u2014 Inter-Annotator Agreement, Prevalence & Bias Paradoxes"
+    count: 19
+    theorems:
+      - name: LingMath.Agreement.kappa_le_one
+        kind: theorem
+        line: 22
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Cohen (1960): corrected agreement is at most one."
+      - name: LingMath.Agreement.kappa_eq_one_iff
+        kind: theorem
+        line: 27
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Cohen (1960): \u03ba attains one exactly at perfect observed agreement."
+      - name: LingMath.Agreement.kappa_eq_zero_iff
+        kind: theorem
+        line: 32
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Cohen (1960): zero \u03ba characterizes agreement at the chance baseline."
+      - name: LingMath.Agreement.kappa_le_po
+        kind: theorem
+        line: 36
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Cohen (1960): subtracting nonnegative chance agreement can only lower raw agreement."
+      - name: LingMath.Agreement.kappa_ge_neg_one
+        kind: theorem
+        line: 57
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Cohen (1960): the binary lower bound of \u22121 extends to every finite annotation table. Use `\u03b9 := Fin 2` for a two-class confusion matrix."
+      - name: LingMath.Agreement.kappa_ge_neg_one_binary
+        kind: theorem
+        line: 88
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Cohen (1960): for a binary table in row-major order, \u03ba is at least \u22121. The exact gap above the bound, scaled by chance disagreement, splits into three nonnegative terms."
+      - name: LingMath.Agreement.peSym_eq_one_sub
+        kind: theorem
+        line: 109
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Feinstein and Cicchetti (1990): symmetric chance disagreement is twice Bernoulli variance."
+      - name: LingMath.Agreement.kappa_sym_formula
+        kind: theorem
+        line: 112
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Feinstein and Cicchetti (1990): symmetric \u03ba measures disagreement relative to prevalence."
+      - name: LingMath.Agreement.kappa_sym_maximized_at_half
+        kind: theorem
+        line: 119
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Feinstein and Cicchetti (1990): balanced prevalence maximizes \u03ba at fixed agreement."
+      - name: LingMath.Agreement.kappa_sym_anti_mono_from_half
+        kind: theorem
+        line: 127
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Feinstein and Cicchetti (1990): \u03ba falls strictly with distance from balanced prevalence."
+      - name: LingMath.Agreement.feinstein_cicchetti_negative_paradox
+        kind: theorem
+        line: 137
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Feinstein and Cicchetti (1990): even high observed agreement gives negative \u03ba whenever observed disagreement exceeds symmetric chance disagreement."
+      - name: LingMath.Agreement.peBias_eq
+        kind: theorem
+        line: 146
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Byrt, Bishop and Carlin (1993): bias lowers expected agreement quadratically."
+      - name: LingMath.Agreement.byrt_bias_increases_kappa
+        kind: theorem
+        line: 151
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Byrt, Bishop and Carlin (1993): greater absolute bias raises \u03ba at fixed imperfect agreement."
+      - name: LingMath.Agreement.peScott_sub_peCohen
+        kind: theorem
+        line: 165
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Scott (1955) and Cohen (1960): pooling increases the baseline by a squared marginal gap."
+      - name: LingMath.Agreement.scott_pi_le_cohen_kappa
+        kind: theorem
+        line: 176
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Scott (1955) and Cohen (1960): \u03c0 is bounded by \u03ba, with equality precisely at perfect agreement or matching marginal distributions."
+      - name: LingMath.Agreement.gwet_pe_le_half
+        kind: theorem
+        line: 201
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Gwet (2008): binary AC1 chance agreement is bounded by one half."
+      - name: LingMath.Agreement.gwet_ac1_ge_two_po_sub_one
+        kind: theorem
+        line: 206
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Gwet (2008): binary AC1 is at least twice observed agreement minus one."
+      - name: LingMath.Agreement.gwet_ac1_ge_cohen_kappa_symmetric
+        kind: theorem
+        line: 213
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Gwet (2008) and Cohen (1960): binary AC1 dominates symmetric-marginal \u03ba."
+      - name: LingMath.Agreement.alpha_comparison
+        kind: theorem
+        line: 241
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Hayes and Krippendorff (2007): sampling two distinct ratings gives the exact finite-sample correction to Scott's \u03c0 and determines when the correction is strict."
+  - module: LingMath.EvalMetrics
+    file: LingMath/EvalMetrics.lean
+    title: "Pillar 3b \u2014 Classification, MT Evaluation & Stratified Aggregation"
+    count: 15
+    theorems:
+      - name: LingMath.EvalMetrics.f1_eq_fBeta_one
+        kind: theorem
+        line: 31
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Van Rijsbergen (1979): unit recall weight recovers the harmonic-mean F1 score."
+      - name: LingMath.EvalMetrics.fBeta_bounds
+        kind: theorem
+        line: 35
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Van Rijsbergen (1979): F\u03b2 stays in the unit interval for all precision/recall pairs in the unit square, including the zero-denominator convention."
+      - name: LingMath.EvalMetrics.sqrt_mul_le_arith_mean
+        kind: theorem
+        line: 45
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Van Rijsbergen (1979): the precision/recall geometric mean is at most the arithmetic mean."
+      - name: LingMath.EvalMetrics.f1_le_sqrt_mul
+        kind: theorem
+        line: 51
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Van Rijsbergen (1979): harmonic-mean F1 never exceeds the precision/recall geometric mean."
+      - name: LingMath.EvalMetrics.f1_le_max
+        kind: theorem
+        line: 59
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Van Rijsbergen (1979): F1 is bounded above by the better of precision and recall."
+      - name: LingMath.EvalMetrics.fBeta_mono_in_beta_of_lt
+        kind: theorem
+        line: 67
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Van Rijsbergen (1979) and Popovi\u0107 (2015): a greater \u03b2 strictly increases F\u03b2, including chrF on character n-gram inputs, when positive precision is below recall."
+      - name: LingMath.EvalMetrics.mcc_ge_neg_one_and_le_one
+        kind: theorem
+        line: 82
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Matthews (1975): for nonnegative cell counts, MCC lies between \u22121 and 1, including degenerate tables. The determinant bound follows by factoring the polynomial difference."
+      - name: LingMath.EvalMetrics.mcc_zero_of_prop_rows
+        kind: theorem
+        line: 97
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Matthews (1975): proportional confusion rows give zero correlation."
+      - name: LingMath.EvalMetrics.mcc_label_flip_invariant
+        kind: theorem
+        line: 101
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Matthews (1975): exchanging positive and negative labels for both raters preserves MCC."
+      - name: LingMath.EvalMetrics.bleuBP_bounds
+        kind: theorem
+        line: 112
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Papineni et al. (2002): the BLEU brevity penalty is positive and at most one."
+      - name: LingMath.EvalMetrics.bleuBP_strictMono_c
+        kind: theorem
+        line: 121
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Papineni et al. (2002): lengthening a short candidate strictly improves its brevity penalty up to and including reference length."
+      - name: LingMath.EvalMetrics.bleu_bounds
+        kind: theorem
+        line: 137
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Papineni et al. (2002): unit-interval penalties and precisions give unit-interval BLEU."
+      - name: LingMath.EvalMetrics.bleu_collapse_of_zero_precision
+        kind: theorem
+        line: 146
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Papineni et al. (2002): missing matches at any one order force unsmoothed BLEU to zero."
+      - name: LingMath.EvalMetrics.standardised_le
+        kind: theorem
+        line: 156
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Simpson (1951): common nonnegative domain weights preserve a splitwise ranking."
+      - name: LingMath.EvalMetrics.pooled_reversal_iff
+        kind: theorem
+        line: 162
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Simpson (1951): the pooled ranking reverses exactly when the change of weights applied to B's scores exceeds A's within-domain advantage measured with A's weights."
+  - module: LingMath.Laws
+    file: LingMath/Laws.lean
+    title: "Pillar 4 \u2014 Quantitative Linguistic Laws & Zipf-Shannon Coding Bounds"
+    count: 13
+    theorems:
+      - name: LingMath.Laws.zipfMandelbrot_pos
+        kind: theorem
+        line: 21
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Zipf (1949) and Mandelbrot (1953): every positive shifted rank has positive frequency."
+      - name: LingMath.Laws.zipfMandelbrot_strictAnti_rank
+        kind: theorem
+        line: 26
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Mandelbrot (1953): a positive exponent makes frequency strictly decrease with rank."
+      - name: LingMath.Laws.zipf_log_log_affine
+        kind: theorem
+        line: 34
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Zipf (1949): log frequency is affine in log rank with slope `-s`."
+      - name: LingMath.Laws.zipf_scale_ratio_invariant
+        kind: theorem
+        line: 40
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Zipf (1949): scaling a rank multiplies frequency by a factor independent of rank and scale coefficient."
+      - name: LingMath.Laws.zipf_exponent_tail_decay
+        kind: theorem
+        line: 46
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Zipf (1949): increasing the exponent lowers every tail frequency relative to rank one."
+      - name: LingMath.Laws.heapsV_pos
+        kind: theorem
+        line: 61
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Heaps (1978): a positive corpus size and coefficient predict a positive vocabulary."
+      - name: LingMath.Laws.heapsV_strictMono
+        kind: theorem
+        line: 65
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Herdan (1960) and Heaps (1978): a positive exponent gives strict vocabulary growth."
+      - name: LingMath.Laws.heaps_ttr_strictAnti
+        kind: theorem
+        line: 70
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Heaps (1978): every exponent below one makes the predicted type-token ratio fall with size."
+      - name: LingMath.Laws.heaps_strict_subadditive
+        kind: theorem
+        line: 78
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Heaps (1978): the vocabulary predicted at combined size is strictly below the sum of the two separate predictions for an exponent below one."
+      - name: LingMath.Laws.menzerath_pos
+        kind: theorem
+        line: 94
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Altmann (1980): positive construct size and scale give positive mean constituent size."
+      - name: LingMath.Laws.menzerath_log_linear
+        kind: theorem
+        line: 98
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Altmann (1980): log mean constituent size is affine in log size and size."
+      - name: LingMath.Laws.menzerath_strictAnti
+        kind: theorem
+        line: 107
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Menzerath (1954) and Altmann (1980): strict decay in either factor suffices for a strict decrease in mean constituent size when both factors are nonincreasing."
+      - name: LingMath.Laws.shannon_zipf_coding_lower_bound
+        kind: theorem
+        line: 120
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Shannon (1948): under Kraft's inequality, expected code length in bits is at least the base-two entropy of the vocabulary distribution."
+  - module: LingMath.RosettaStone
+    file: LingMath/RosettaStone.lean
+    title: "Rosetta Stone \u2014 Cross-Convention Bridges & Measurement Invariants"
+    count: 14
+    theorems:
+      - name: LingMath.RosettaStone.entropy_base_bridge
+        kind: theorem
+        line: 23
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Shannon (1948): entropy converts in either direction by the log of the source base in the destination base."
+      - name: LingMath.RosettaStone.maas_decimal_conversion
+        kind: theorem
+        line: 44
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Maas (1972): the decimal squared parameter is the natural-log parameter times `log 10`."
+      - name: LingMath.RosettaStone.maas_all_three_bridge
+        kind: theorem
+        line: 52
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Maas (1972): the natural-log, decimal and rooted decimal conventions induce the same strict order, and squaring the rooted score recovers the scaled natural-log score."
+      - name: LingMath.RosettaStone.yule_moment_convention_bridge
+        kind: theorem
+        line: 70
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Yule (1944): substituting type count for the first moment in characteristic I gives an exact attenuation factor relative to moment-based I, equivalently to the reciprocal of K."
+      - name: LingMath.RosettaStone.dispersion_norm_compatibility
+        kind: theorem
+        line: 90
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Gries (2008): equal minimum part shares below one preserve the strict ordering of DP."
+      - name: LingMath.RosettaStone.agreement_rosetta_chain
+        kind: theorem
+        line: 98
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Scott (1955), Cohen (1960), and Krippendorff (2011): for two coders rating the same items, pooled marginals give \u03c0, separate marginals give \u03ba, and sampling without replacement from the pooled ratings gives \u03b1. The two conversion increments over \u03c0 are nonnegative."
+      - name: LingMath.RosettaStone.pmi_window_bridge
+        kind: theorem
+        line: 129
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Church and Hanks (1990): dividing the joint-to-independent frequency ratio by the window span subtracts exactly the logarithm of that span from PMI."
+      - name: LingMath.RosettaStone.window_lexdiv_doc_independence
+        kind: theorem
+        line: 137
+        axioms: [propext, Quot.sound]
+        summary: "Document-local windowed lexical diversity: a metric of an indexed document retains its value when any list of sibling documents is appended."
+      - name: LingMath.RosettaStone.segmented_ttr_exact_multiple_conservation
+        kind: theorem
+        line: 156
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Segmented TTR: appending a full segment to exactly `k` full segments includes its TTR in the sum and gives each of the resulting segments weight `1 / (k + 1)`."
+      - name: LingMath.RosettaStone.segmented_ttr_final_sensitivity
+        kind: theorem
+        line: 175
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Segmented TTR: changing the last complete segment changes the corpus score by its TTR difference divided by the positive segment count, giving strict sensitivity to that segment."
+      - name: LingMath.RosettaStone.hypergeometric_support_iff
+        kind: theorem
+        line: 189
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "HD-D sampling support: the number of equally likely samples is positive exactly when the requested draw fits inside the corpus."
+      - name: LingMath.RosettaStone.hdd_hypergeometric_support
+        kind: theorem
+        line: 194
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "HD-D lexical diversity: a present type has positive inclusion probability in every supported nonempty draw without replacement."
+      - name: LingMath.RosettaStone.readability_linear_monotone_in_difficult
+        kind: theorem
+        line: 208
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "Dale\u2013Chall readability: at fixed average sentence length and token count, increasing the difficult-word count strictly increases the score by the indicated exact increment."
+      - name: LingMath.RosettaStone.ngram_match_length_guard
+        kind: theorem
+        line: 218
+        axioms: [propext, Classical.choice, Quot.sound]
+        summary: "N-gram matching: if the slice width is below the target length, no document offset (including the end offset) contributes a match."

@@ -1,0 +1,1604 @@
+{
+  "library": "LingMath",
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "total_lingmath_theorems": 127,
+  "verified_axiom_clean_count": 127,
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "modules": [
+    {
+      "module": "LingMath.Diversity",
+      "short": "Diversity",
+      "file": "LingMath/Diversity.lean",
+      "title": "Pillar 1 — Lexical Diversity, Frequency Moments & Information-Theoretic Richness",
+      "count": 32,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "types_le_tokens",
+          "full_name": "LingMath.Diversity.types_le_tokens",
+          "line": 31,
+          "doc": "In type–token analysis, every distinct type accounts for at least one token.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "ttr_pos",
+          "full_name": "LingMath.Diversity.ttr_pos",
+          "line": 35,
+          "doc": "The type–token ratio of a nonempty text is strictly positive.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "ttr_le_one",
+          "full_name": "LingMath.Diversity.ttr_le_one",
+          "line": 40,
+          "doc": "The type–token ratio is at most one for every text.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "ttr_eq_one_iff_nodup",
+          "full_name": "LingMath.Diversity.ttr_eq_one_iff_nodup",
+          "line": 44,
+          "doc": "A nonempty text attains unit type–token ratio exactly when no token repeats.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "types_mono_append",
+          "full_name": "LingMath.Diversity.types_mono_append",
+          "line": 51,
+          "doc": "Vocabulary growth under concatenation is bounded by the vocabulary of the added text.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "herdanC_bounds",
+          "full_name": "LingMath.Diversity.herdanC_bounds",
+          "line": 70,
+          "doc": "Herdan's C lies in the unit interval for a vocabulary between one and the text length.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "herdanC_eq_one_iff",
+          "full_name": "LingMath.Diversity.herdanC_eq_one_iff",
+          "line": 76,
+          "doc": "Herdan's C attains one precisely when the vocabulary exhausts the tokens.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "herdanC_strictMono_V",
+          "full_name": "LingMath.Diversity.herdanC_strictMono_V",
+          "line": 82,
+          "doc": "At fixed length greater than one, Herdan's C strictly increases with positive type count.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "guiraudR_le_sqrt",
+          "full_name": "LingMath.Diversity.guiraudR_le_sqrt",
+          "line": 87,
+          "doc": "Guiraud's R ranges from zero to the square root of the token count.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "guiraudR_sq_eq",
+          "full_name": "LingMath.Diversity.guiraudR_sq_eq",
+          "line": 93,
+          "doc": "Squaring Guiraud's R gives the ordinary type–token ratio times the type count.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "log_le_dugastU",
+          "full_name": "LingMath.Diversity.log_le_dugastU",
+          "line": 99,
+          "doc": "Dugast's Uber index is at least log length when at least one type repeats.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "dugastU_eq_inv_maas",
+          "full_name": "LingMath.Diversity.dugastU_eq_inv_maas",
+          "line": 106,
+          "doc": "In the natural-log convention, Dugast's U is the reciprocal of Maas's index.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "tokenTotal_le_moment2",
+          "full_name": "LingMath.Diversity.tokenTotal_le_moment2",
+          "line": 132,
+          "doc": "In Yule's frequency table each observed count contributes at least itself to moment two.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "moment2_le_tokenTotal_sq",
+          "full_name": "LingMath.Diversity.moment2_le_tokenTotal_sq",
+          "line": 138,
+          "doc": "Simpson's same-type ordered pairs are bounded by the number of all ordered token pairs.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "sq_tokenTotal_le_card_mul_moment2",
+          "full_name": "LingMath.Diversity.sq_tokenTotal_le_card_mul_moment2",
+          "line": 142,
+          "doc": "Cauchy–Schwarz bounds squared token mass by vocabulary size times Yule's second moment.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "yuleK_nonneg",
+          "full_name": "LingMath.Diversity.yuleK_nonneg",
+          "line": 147,
+          "doc": "Yule's K (1944) is nonnegative for every frequency table.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "yuleK_eq_zero_iff_all_hapax",
+          "full_name": "LingMath.Diversity.yuleK_eq_zero_iff_all_hapax",
+          "line": 152,
+          "doc": "Yule's K (1944) vanishes on an observed vocabulary exactly when every type is a hapax.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "yuleK_lt_const",
+          "full_name": "LingMath.Diversity.yuleK_lt_const",
+          "line": 169,
+          "doc": "Yule's K (1944) has the finite-length ceiling attained by a one-type vocabulary.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "yuleK_mul_yuleI",
+          "full_name": "LingMath.Diversity.yuleK_mul_yuleI",
+          "line": 179,
+          "doc": "Yule's K and I (1944) multiply to ten thousand when repeated tokens give positive excess.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "simpsonD_ge_inv_types",
+          "full_name": "LingMath.Diversity.simpsonD_ge_inv_types",
+          "line": 185,
+          "doc": "Simpson's concentration is at least reciprocal vocabulary size for positive token mass.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "simpsonD_le_one",
+          "full_name": "LingMath.Diversity.simpsonD_le_one",
+          "line": 195,
+          "doc": "Simpson's with-replacement concentration is at most one.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "yuleK_eq_scaled_simpsonD_sub_inv",
+          "full_name": "LingMath.Diversity.yuleK_eq_scaled_simpsonD_sub_inv",
+          "line": 199,
+          "doc": "Yule's K (1944) is scaled Simpson concentration with the self-pair contribution removed.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "shannonH_nonneg",
+          "full_name": "LingMath.Diversity.shannonH_nonneg",
+          "line": 220,
+          "doc": "Shannon entropy (1948) is nonnegative for a positive type distribution of unit mass.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "shannonH_le_log_card",
+          "full_name": "LingMath.Diversity.shannonH_le_log_card",
+          "line": 228,
+          "doc": "The Gibbs bound caps Shannon entropy (1948) by log vocabulary size.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "shannonH_uniform",
+          "full_name": "LingMath.Diversity.shannonH_uniform",
+          "line": 239,
+          "doc": "A uniform vocabulary attains Shannon's maximum entropy of log type count.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "perplexity_and_evenness_bounds",
+          "full_name": "LingMath.Diversity.perplexity_and_evenness_bounds",
+          "line": 251,
+          "doc": "Shannon perplexity lies between one and vocabulary size, and Pielou evenness in [0,1]. At a singleton the totalized quotient defining evenness takes the value zero.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "inv_simpson_le_perplexity",
+          "full_name": "LingMath.Diversity.inv_simpson_le_perplexity",
+          "line": 263,
+          "doc": "Hill's order-two effective vocabulary (inverse Simpson) is at most Shannon perplexity.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "maas_nonneg",
+          "full_name": "LingMath.Diversity.maas_nonneg",
+          "line": 279,
+          "doc": "Maas's index is nonnegative whenever a positive vocabulary fits in its text.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "maas_le_inv_logb",
+          "full_name": "LingMath.Diversity.maas_le_inv_logb",
+          "line": 284,
+          "doc": "At fixed length, the single-type vocabulary supplies the upper bound for Maas's index.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "maas_base_change",
+          "full_name": "LingMath.Diversity.maas_base_change",
+          "line": 291,
+          "doc": "Changing Maas's base multiplies every index by the same logarithmic conversion factor.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "maas_rank_invariance",
+          "full_name": "LingMath.Diversity.maas_rank_invariance",
+          "line": 298,
+          "doc": "Maas rankings agree across log bases and are preserved by the square-root convention when the first score is nonnegative.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "maas_length_shrink_under_const_ttr",
+          "full_name": "LingMath.Diversity.maas_length_shrink_under_const_ttr",
+          "line": 310,
+          "doc": "At a fixed type–token ratio strictly between zero and one, Maas's index strictly decreases as text length increases above one.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "LingMath.Dispersion",
+      "short": "Dispersion",
+      "file": "LingMath/Dispersion.lean",
+      "title": "Pillar 2a — Corpus Dispersion Bounds, Contraction & Rank Compatibility",
+      "count": 17,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "DP_nonneg",
+          "full_name": "LingMath.Dispersion.DP_nonneg",
+          "line": 27,
+          "doc": "Gries (2008): deviation of proportions is nonnegative on every finite partition.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "DP_eq_zero_iff",
+          "full_name": "LingMath.Dispersion.DP_eq_zero_iff",
+          "line": 32,
+          "doc": "Gries (2008): DP vanishes exactly when every part receives its expected word share.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "DP_eq_sum_pos_diff",
+          "full_name": "LingMath.Dispersion.DP_eq_sum_pos_diff",
+          "line": 37,
+          "doc": "Gries (2008): with equal total mass, DP equals the sum of positive excess shares.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "DP_le_one_sub_min",
+          "full_name": "LingMath.Dispersion.DP_le_one_sub_min",
+          "line": 49,
+          "doc": "Gries (2020): a lower bound on part sizes gives the partition-specific DP ceiling.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "DP_le_one",
+          "full_name": "LingMath.Dispersion.DP_le_one",
+          "line": 62,
+          "doc": "Gries (2008): the deviation between probability shares is at most one.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "DP_attains_ceiling",
+          "full_name": "LingMath.Dispersion.DP_attains_ceiling",
+          "line": 68,
+          "doc": "Gries (2020): concentration in a part of share m gives DP exactly 1 − m. Choosing a smallest part thus attains the partition ceiling.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "DP_symm",
+          "full_name": "LingMath.Dispersion.DP_symm",
+          "line": 79,
+          "doc": "Gries (2008): exchanging expected and observed shares preserves DP.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "DP_triangle",
+          "full_name": "LingMath.Dispersion.DP_triangle",
+          "line": 83,
+          "doc": "Gries (2008): DP between two profiles is bounded by their distances through a third.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "DP_sum_equiv",
+          "full_name": "LingMath.Dispersion.DP_sum_equiv",
+          "line": 91,
+          "doc": "Gries (2008): bijectively relabeling corpus parts and both profiles preserves DP.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "DP_merge_le",
+          "full_name": "LingMath.Dispersion.DP_merge_le",
+          "line": 96,
+          "doc": "Gries (2008): pooling distinct parts a and b under label a can only decrease DP.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "DP_norm_bounds",
+          "full_name": "LingMath.Dispersion.DP_norm_bounds",
+          "line": 116,
+          "doc": "Gries (2020): dividing DP by the partition ceiling gives a score in the unit interval.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "DP_norm_attains_ceiling",
+          "full_name": "LingMath.Dispersion.DP_norm_attains_ceiling",
+          "line": 123,
+          "doc": "Gries (2020): concentration in a smallest part gives normalized DP exactly one.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "DP_norm_rank_reversal",
+          "full_name": "LingMath.Dispersion.DP_norm_rank_reversal",
+          "line": 130,
+          "doc": "Gries (2020): a balanced two-part corpus and a 10:90 corpus give opposite rankings under raw and ceiling-normalized DP.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "juillandD_nonneg_of_nonneg",
+          "full_name": "LingMath.Dispersion.juillandD_nonneg_of_nonneg",
+          "line": 148,
+          "doc": "Juilland's D is nonnegative for nonnegative frequencies with positive mean.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "juillandD_le_one",
+          "full_name": "LingMath.Dispersion.juillandD_le_one",
+          "line": 167,
+          "doc": "Juilland's D is at most one because its normalized dispersion term is nonnegative.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "juillandD_eq_one_iff_const",
+          "full_name": "LingMath.Dispersion.juillandD_eq_one_iff_const",
+          "line": 171,
+          "doc": "Juilland's D attains one exactly when every part frequency equals the positive mean.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "carrollD2_bounds",
+          "full_name": "LingMath.Dispersion.carrollD2_bounds",
+          "line": 185,
+          "doc": "Carroll's D₂ (Shannon 1948) lies between zero and one, including for empty word shares.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "LingMath.Keyness",
+      "short": "Keyness",
+      "file": "LingMath/Keyness.lean",
+      "title": "Pillar 2b — Keyness, Collocation Scaling & Association Bounds",
+      "count": 17,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "pmi_symm",
+          "full_name": "LingMath.Keyness.pmi_symm",
+          "line": 30,
+          "doc": "Church and Hanks (1990): exchanging the two words preserves PMI.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "pmi_indep_eq_zero",
+          "full_name": "LingMath.Keyness.pmi_indep_eq_zero",
+          "line": 34,
+          "doc": "Church and Hanks (1990): independent words have zero PMI.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "pmi_upper_bounds",
+          "full_name": "LingMath.Keyness.pmi_upper_bounds",
+          "line": 39,
+          "doc": "The smaller marginal surprisal and the joint surprisal both bound the PMI of Church and Hanks (1990), as used in Bouma's normalization (2009).",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "npmi_le_one",
+          "full_name": "LingMath.Keyness.npmi_le_one",
+          "line": 49,
+          "doc": "Bouma (2009): joint self-information normalizes PMI to at most one.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "npmi_ge_neg_one",
+          "full_name": "LingMath.Keyness.npmi_ge_neg_one",
+          "line": 55,
+          "doc": "Bouma (2009): a marginal product at most one gives the lower endpoint bound for NPMI.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "pmi_base_change",
+          "full_name": "LingMath.Keyness.pmi_base_change",
+          "line": 62,
+          "doc": "Church and Hanks (1990): changing PMI units multiplies by the old base's log in new units.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "pmi_window_span_shift",
+          "full_name": "LingMath.Keyness.pmi_window_span_shift",
+          "line": 67,
+          "doc": "Church and Hanks (1990): counting S opportunities per token subtracts log S from PMI.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "dice_bounds",
+          "full_name": "LingMath.Keyness.dice_bounds",
+          "line": 82,
+          "doc": "Dice association lies in the unit interval for admissible co-occurrence counts.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "dice_symm",
+          "full_name": "LingMath.Keyness.dice_symm",
+          "line": 87,
+          "doc": "Dice association treats both members of a collocation symmetrically.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "logDice_le_fourteen",
+          "full_name": "LingMath.Keyness.logDice_le_fourteen",
+          "line": 91,
+          "doc": "Rychlý (2008): fourteen bounds logDice for admissible counts.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "logDice_mono_fxy",
+          "full_name": "LingMath.Keyness.logDice_mono_fxy",
+          "line": 98,
+          "doc": "Rychlý (2008): increasing a positive joint count at fixed marginals increases logDice weakly.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "logDice_scale_invariant",
+          "full_name": "LingMath.Keyness.logDice_scale_invariant",
+          "line": 108,
+          "doc": "Rychlý (2008): common positive rescaling of all frequencies preserves logDice.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "g2_nonneg",
+          "full_name": "LingMath.Keyness.g2_nonneg",
+          "line": 123,
+          "doc": "Dunning (1993): positive observed and expected counts of equal total give nonnegative G².",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "g2_eq_zero_of_eq",
+          "full_name": "LingMath.Keyness.g2_eq_zero_of_eq",
+          "line": 138,
+          "doc": "Dunning (1993): cellwise agreement of observed and expected counts gives zero deviance.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "g2_linear_scaling",
+          "full_name": "LingMath.Keyness.g2_linear_scaling",
+          "line": 143,
+          "doc": "Dunning (1993): positive corpus replication scales G² by the replication factor.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "logRatio_scale_invariant",
+          "full_name": "LingMath.Keyness.logRatio_scale_invariant",
+          "line": 152,
+          "doc": "Hardie (2014): independently replicating either corpus preserves Log Ratio.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "logRatio_antisymm",
+          "full_name": "LingMath.Keyness.logRatio_antisymm",
+          "line": 157,
+          "doc": "Hardie (2014): exchanging target and reference negates Log Ratio.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "LingMath.Agreement",
+      "short": "Agreement",
+      "file": "LingMath/Agreement.lean",
+      "title": "Pillar 3a — Inter-Annotator Agreement, Prevalence & Bias Paradoxes",
+      "count": 19,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "kappa_le_one",
+          "full_name": "LingMath.Agreement.kappa_le_one",
+          "line": 22,
+          "doc": "Cohen (1960): corrected agreement is at most one.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "kappa_eq_one_iff",
+          "full_name": "LingMath.Agreement.kappa_eq_one_iff",
+          "line": 27,
+          "doc": "Cohen (1960): κ attains one exactly at perfect observed agreement.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "kappa_eq_zero_iff",
+          "full_name": "LingMath.Agreement.kappa_eq_zero_iff",
+          "line": 32,
+          "doc": "Cohen (1960): zero κ characterizes agreement at the chance baseline.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "kappa_le_po",
+          "full_name": "LingMath.Agreement.kappa_le_po",
+          "line": 36,
+          "doc": "Cohen (1960): subtracting nonnegative chance agreement can only lower raw agreement.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "kappa_ge_neg_one",
+          "full_name": "LingMath.Agreement.kappa_ge_neg_one",
+          "line": 57,
+          "doc": "Cohen (1960): the binary lower bound of −1 extends to every finite annotation table. Use `ι := Fin 2` for a two-class confusion matrix.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "kappa_ge_neg_one_binary",
+          "full_name": "LingMath.Agreement.kappa_ge_neg_one_binary",
+          "line": 88,
+          "doc": "Cohen (1960): for a binary table in row-major order, κ is at least −1. The exact gap above the bound, scaled by chance disagreement, splits into three nonnegative terms.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "peSym_eq_one_sub",
+          "full_name": "LingMath.Agreement.peSym_eq_one_sub",
+          "line": 109,
+          "doc": "Feinstein and Cicchetti (1990): symmetric chance disagreement is twice Bernoulli variance.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "kappa_sym_formula",
+          "full_name": "LingMath.Agreement.kappa_sym_formula",
+          "line": 112,
+          "doc": "Feinstein and Cicchetti (1990): symmetric κ measures disagreement relative to prevalence.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "kappa_sym_maximized_at_half",
+          "full_name": "LingMath.Agreement.kappa_sym_maximized_at_half",
+          "line": 119,
+          "doc": "Feinstein and Cicchetti (1990): balanced prevalence maximizes κ at fixed agreement.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "kappa_sym_anti_mono_from_half",
+          "full_name": "LingMath.Agreement.kappa_sym_anti_mono_from_half",
+          "line": 127,
+          "doc": "Feinstein and Cicchetti (1990): κ falls strictly with distance from balanced prevalence.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "feinstein_cicchetti_negative_paradox",
+          "full_name": "LingMath.Agreement.feinstein_cicchetti_negative_paradox",
+          "line": 137,
+          "doc": "Feinstein and Cicchetti (1990): even high observed agreement gives negative κ whenever observed disagreement exceeds symmetric chance disagreement.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "peBias_eq",
+          "full_name": "LingMath.Agreement.peBias_eq",
+          "line": 146,
+          "doc": "Byrt, Bishop and Carlin (1993): bias lowers expected agreement quadratically.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "byrt_bias_increases_kappa",
+          "full_name": "LingMath.Agreement.byrt_bias_increases_kappa",
+          "line": 151,
+          "doc": "Byrt, Bishop and Carlin (1993): greater absolute bias raises κ at fixed imperfect agreement.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "peScott_sub_peCohen",
+          "full_name": "LingMath.Agreement.peScott_sub_peCohen",
+          "line": 165,
+          "doc": "Scott (1955) and Cohen (1960): pooling increases the baseline by a squared marginal gap.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "scott_pi_le_cohen_kappa",
+          "full_name": "LingMath.Agreement.scott_pi_le_cohen_kappa",
+          "line": 176,
+          "doc": "Scott (1955) and Cohen (1960): π is bounded by κ, with equality precisely at perfect agreement or matching marginal distributions.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "gwet_pe_le_half",
+          "full_name": "LingMath.Agreement.gwet_pe_le_half",
+          "line": 201,
+          "doc": "Gwet (2008): binary AC1 chance agreement is bounded by one half.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "gwet_ac1_ge_two_po_sub_one",
+          "full_name": "LingMath.Agreement.gwet_ac1_ge_two_po_sub_one",
+          "line": 206,
+          "doc": "Gwet (2008): binary AC1 is at least twice observed agreement minus one.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "gwet_ac1_ge_cohen_kappa_symmetric",
+          "full_name": "LingMath.Agreement.gwet_ac1_ge_cohen_kappa_symmetric",
+          "line": 213,
+          "doc": "Gwet (2008) and Cohen (1960): binary AC1 dominates symmetric-marginal κ.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "alpha_comparison",
+          "full_name": "LingMath.Agreement.alpha_comparison",
+          "line": 241,
+          "doc": "Hayes and Krippendorff (2007): sampling two distinct ratings gives the exact finite-sample correction to Scott's π and determines when the correction is strict.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "LingMath.EvalMetrics",
+      "short": "EvalMetrics",
+      "file": "LingMath/EvalMetrics.lean",
+      "title": "Pillar 3b — Classification, MT Evaluation & Stratified Aggregation",
+      "count": 15,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "f1_eq_fBeta_one",
+          "full_name": "LingMath.EvalMetrics.f1_eq_fBeta_one",
+          "line": 31,
+          "doc": "Van Rijsbergen (1979): unit recall weight recovers the harmonic-mean F1 score.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "fBeta_bounds",
+          "full_name": "LingMath.EvalMetrics.fBeta_bounds",
+          "line": 35,
+          "doc": "Van Rijsbergen (1979): Fβ stays in the unit interval for all precision/recall pairs in the unit square, including the zero-denominator convention.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "sqrt_mul_le_arith_mean",
+          "full_name": "LingMath.EvalMetrics.sqrt_mul_le_arith_mean",
+          "line": 45,
+          "doc": "Van Rijsbergen (1979): the precision/recall geometric mean is at most the arithmetic mean.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "f1_le_sqrt_mul",
+          "full_name": "LingMath.EvalMetrics.f1_le_sqrt_mul",
+          "line": 51,
+          "doc": "Van Rijsbergen (1979): harmonic-mean F1 never exceeds the precision/recall geometric mean.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "f1_le_max",
+          "full_name": "LingMath.EvalMetrics.f1_le_max",
+          "line": 59,
+          "doc": "Van Rijsbergen (1979): F1 is bounded above by the better of precision and recall.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "fBeta_mono_in_beta_of_lt",
+          "full_name": "LingMath.EvalMetrics.fBeta_mono_in_beta_of_lt",
+          "line": 67,
+          "doc": "Van Rijsbergen (1979) and Popović (2015): a greater β strictly increases Fβ, including chrF on character n-gram inputs, when positive precision is below recall.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "mcc_ge_neg_one_and_le_one",
+          "full_name": "LingMath.EvalMetrics.mcc_ge_neg_one_and_le_one",
+          "line": 82,
+          "doc": "Matthews (1975): for nonnegative cell counts, MCC lies between −1 and 1, including degenerate tables. The determinant bound follows by factoring the polynomial difference.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "mcc_zero_of_prop_rows",
+          "full_name": "LingMath.EvalMetrics.mcc_zero_of_prop_rows",
+          "line": 97,
+          "doc": "Matthews (1975): proportional confusion rows give zero correlation.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "mcc_label_flip_invariant",
+          "full_name": "LingMath.EvalMetrics.mcc_label_flip_invariant",
+          "line": 101,
+          "doc": "Matthews (1975): exchanging positive and negative labels for both raters preserves MCC.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "bleuBP_bounds",
+          "full_name": "LingMath.EvalMetrics.bleuBP_bounds",
+          "line": 112,
+          "doc": "Papineni et al. (2002): the BLEU brevity penalty is positive and at most one.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "bleuBP_strictMono_c",
+          "full_name": "LingMath.EvalMetrics.bleuBP_strictMono_c",
+          "line": 121,
+          "doc": "Papineni et al. (2002): lengthening a short candidate strictly improves its brevity penalty up to and including reference length.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "bleu_bounds",
+          "full_name": "LingMath.EvalMetrics.bleu_bounds",
+          "line": 137,
+          "doc": "Papineni et al. (2002): unit-interval penalties and precisions give unit-interval BLEU.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "bleu_collapse_of_zero_precision",
+          "full_name": "LingMath.EvalMetrics.bleu_collapse_of_zero_precision",
+          "line": 146,
+          "doc": "Papineni et al. (2002): missing matches at any one order force unsmoothed BLEU to zero.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "standardised_le",
+          "full_name": "LingMath.EvalMetrics.standardised_le",
+          "line": 156,
+          "doc": "Simpson (1951): common nonnegative domain weights preserve a splitwise ranking.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "pooled_reversal_iff",
+          "full_name": "LingMath.EvalMetrics.pooled_reversal_iff",
+          "line": 162,
+          "doc": "Simpson (1951): the pooled ranking reverses exactly when the change of weights applied to B's scores exceeds A's within-domain advantage measured with A's weights.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "LingMath.Laws",
+      "short": "Laws",
+      "file": "LingMath/Laws.lean",
+      "title": "Pillar 4 — Quantitative Linguistic Laws & Zipf-Shannon Coding Bounds",
+      "count": 13,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "zipfMandelbrot_pos",
+          "full_name": "LingMath.Laws.zipfMandelbrot_pos",
+          "line": 21,
+          "doc": "Zipf (1949) and Mandelbrot (1953): every positive shifted rank has positive frequency.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "zipfMandelbrot_strictAnti_rank",
+          "full_name": "LingMath.Laws.zipfMandelbrot_strictAnti_rank",
+          "line": 26,
+          "doc": "Mandelbrot (1953): a positive exponent makes frequency strictly decrease with rank.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "zipf_log_log_affine",
+          "full_name": "LingMath.Laws.zipf_log_log_affine",
+          "line": 34,
+          "doc": "Zipf (1949): log frequency is affine in log rank with slope `-s`.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "zipf_scale_ratio_invariant",
+          "full_name": "LingMath.Laws.zipf_scale_ratio_invariant",
+          "line": 40,
+          "doc": "Zipf (1949): scaling a rank multiplies frequency by a factor independent of rank and scale coefficient.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "zipf_exponent_tail_decay",
+          "full_name": "LingMath.Laws.zipf_exponent_tail_decay",
+          "line": 46,
+          "doc": "Zipf (1949): increasing the exponent lowers every tail frequency relative to rank one.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "heapsV_pos",
+          "full_name": "LingMath.Laws.heapsV_pos",
+          "line": 61,
+          "doc": "Heaps (1978): a positive corpus size and coefficient predict a positive vocabulary.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "heapsV_strictMono",
+          "full_name": "LingMath.Laws.heapsV_strictMono",
+          "line": 65,
+          "doc": "Herdan (1960) and Heaps (1978): a positive exponent gives strict vocabulary growth.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "heaps_ttr_strictAnti",
+          "full_name": "LingMath.Laws.heaps_ttr_strictAnti",
+          "line": 70,
+          "doc": "Heaps (1978): every exponent below one makes the predicted type-token ratio fall with size.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "heaps_strict_subadditive",
+          "full_name": "LingMath.Laws.heaps_strict_subadditive",
+          "line": 78,
+          "doc": "Heaps (1978): the vocabulary predicted at combined size is strictly below the sum of the two separate predictions for an exponent below one.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "menzerath_pos",
+          "full_name": "LingMath.Laws.menzerath_pos",
+          "line": 94,
+          "doc": "Altmann (1980): positive construct size and scale give positive mean constituent size.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "menzerath_log_linear",
+          "full_name": "LingMath.Laws.menzerath_log_linear",
+          "line": 98,
+          "doc": "Altmann (1980): log mean constituent size is affine in log size and size.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "menzerath_strictAnti",
+          "full_name": "LingMath.Laws.menzerath_strictAnti",
+          "line": 107,
+          "doc": "Menzerath (1954) and Altmann (1980): strict decay in either factor suffices for a strict decrease in mean constituent size when both factors are nonincreasing.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "shannon_zipf_coding_lower_bound",
+          "full_name": "LingMath.Laws.shannon_zipf_coding_lower_bound",
+          "line": 120,
+          "doc": "Shannon (1948): under Kraft's inequality, expected code length in bits is at least the base-two entropy of the vocabulary distribution.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "LingMath.RosettaStone",
+      "short": "RosettaStone",
+      "file": "LingMath/RosettaStone.lean",
+      "title": "Rosetta Stone — Cross-Convention Bridges & Measurement Invariants",
+      "count": 14,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "entropy_base_bridge",
+          "full_name": "LingMath.RosettaStone.entropy_base_bridge",
+          "line": 23,
+          "doc": "Shannon (1948): entropy converts in either direction by the log of the source base in the destination base.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "maas_decimal_conversion",
+          "full_name": "LingMath.RosettaStone.maas_decimal_conversion",
+          "line": 44,
+          "doc": "Maas (1972): the decimal squared parameter is the natural-log parameter times `log 10`.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "maas_all_three_bridge",
+          "full_name": "LingMath.RosettaStone.maas_all_three_bridge",
+          "line": 52,
+          "doc": "Maas (1972): the natural-log, decimal and rooted decimal conventions induce the same strict order, and squaring the rooted score recovers the scaled natural-log score.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "yule_moment_convention_bridge",
+          "full_name": "LingMath.RosettaStone.yule_moment_convention_bridge",
+          "line": 70,
+          "doc": "Yule (1944): substituting type count for the first moment in characteristic I gives an exact attenuation factor relative to moment-based I, equivalently to the reciprocal of K.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "dispersion_norm_compatibility",
+          "full_name": "LingMath.RosettaStone.dispersion_norm_compatibility",
+          "line": 90,
+          "doc": "Gries (2008): equal minimum part shares below one preserve the strict ordering of DP.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "agreement_rosetta_chain",
+          "full_name": "LingMath.RosettaStone.agreement_rosetta_chain",
+          "line": 98,
+          "doc": "Scott (1955), Cohen (1960), and Krippendorff (2011): for two coders rating the same items, pooled marginals give π, separate marginals give κ, and sampling without replacement from the pooled ratings gives α. The two conversion increments over π are nonnegative.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "pmi_window_bridge",
+          "full_name": "LingMath.RosettaStone.pmi_window_bridge",
+          "line": 129,
+          "doc": "Church and Hanks (1990): dividing the joint-to-independent frequency ratio by the window span subtracts exactly the logarithm of that span from PMI.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "window_lexdiv_doc_independence",
+          "full_name": "LingMath.RosettaStone.window_lexdiv_doc_independence",
+          "line": 137,
+          "doc": "Document-local windowed lexical diversity: a metric of an indexed document retains its value when any list of sibling documents is appended.",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "segmented_ttr_exact_multiple_conservation",
+          "full_name": "LingMath.RosettaStone.segmented_ttr_exact_multiple_conservation",
+          "line": 156,
+          "doc": "Segmented TTR: appending a full segment to exactly `k` full segments includes its TTR in the sum and gives each of the resulting segments weight `1 / (k + 1)`.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "segmented_ttr_final_sensitivity",
+          "full_name": "LingMath.RosettaStone.segmented_ttr_final_sensitivity",
+          "line": 175,
+          "doc": "Segmented TTR: changing the last complete segment changes the corpus score by its TTR difference divided by the positive segment count, giving strict sensitivity to that segment.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "hypergeometric_support_iff",
+          "full_name": "LingMath.RosettaStone.hypergeometric_support_iff",
+          "line": 189,
+          "doc": "HD-D sampling support: the number of equally likely samples is positive exactly when the requested draw fits inside the corpus.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "hdd_hypergeometric_support",
+          "full_name": "LingMath.RosettaStone.hdd_hypergeometric_support",
+          "line": 194,
+          "doc": "HD-D lexical diversity: a present type has positive inclusion probability in every supported nonempty draw without replacement.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "readability_linear_monotone_in_difficult",
+          "full_name": "LingMath.RosettaStone.readability_linear_monotone_in_difficult",
+          "line": 208,
+          "doc": "Dale–Chall readability: at fixed average sentence length and token count, increasing the difficult-word count strictly increases the score by the indicated exact increment.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "kind": "theorem",
+          "name": "ngram_match_length_guard",
+          "full_name": "LingMath.RosettaStone.ngram_match_length_guard",
+          "line": 218,
+          "doc": "N-gram matching: if the slice width is below the target length, no document offset (including the end offset) contributes a match.",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ]
+    }
+  ],
+  "legacy_counts": {
+    "CorpusLean/Basic.lean": 10,
+    "CorpusLean/LingVerify.lean": 23
+  }
+}
